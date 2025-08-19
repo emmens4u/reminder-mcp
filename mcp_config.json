@@ -1,0 +1,12 @@
+{
+  "mcp.servers": {
+    "reminder-mcp": {
+      "command": "python",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "C:\\Users\\EmmanuelMensah\\Desktop\\AMALITECH\\reminder-mcp\\mcp_reminder_server.py"
+      ]
+    }
+  }
+}

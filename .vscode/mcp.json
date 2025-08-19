@@ -1,0 +1,9 @@
+{
+  "mcp.servers": {
+    "reminder-mcp": {
+      "command": "python",
+      "args": ["mcp_reminder_server.py"],
+      "cwd": "${workspaceFolder}"
+    }
+  }
+}
